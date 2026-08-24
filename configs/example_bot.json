@@ -1,0 +1,20 @@
+{
+  "id": "example_bot",
+  "name": "Gemini Assistant",
+  "groupme_bot_id": "YOUR_GROUPME_BOT_ID_HERE",
+  "group_id": "",
+  "is_running": true,
+  "model": "google/gemini-2.5-flash",
+  "trigger_phrases": [
+    "@bot",
+    "!ask",
+    "hey bot"
+  ],
+  "context_message_count": 10,
+  "system_prompt": "You are a helpful, witty, and concise AI assistant in a GroupMe group chat. Keep responses conversational, natural, and under 900 characters when possible.",
+  "image_input_enabled": true,
+  "temperature": 0.7,
+  "max_tokens": 800,
+  "created_at": "2026-08-24T00:00:00.000Z",
+  "updated_at": "2026-08-24T00:00:00.000Z"
+}

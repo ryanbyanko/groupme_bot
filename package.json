@@ -1,0 +1,26 @@
+{
+  "name": "groupme-bot-base",
+  "version": "1.0.0",
+  "description": "Multi-bot LLM management platform for GroupMe with visual web dashboard, sliding context memory, and OpenRouter integration.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "groupme",
+    "groupme-bot",
+    "llm",
+    "openrouter",
+    "gemini",
+    "openai",
+    "claude",
+    "cloud-run"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
